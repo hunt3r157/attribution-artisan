@@ -1,39 +1,46 @@
 {
-  "name": "attribution-artisan",
-  "version": "0.1.2",
-  "description": "Generate THIRD_PARTY_NOTICES.md and JSON from installed dependencies. Zero-dep CLI + GitHub Action.",
-  "license": "MIT",
-  "type": "module",
-  "bin": {
-    "attribution-artisan": "bin/attribution-artisan.mjs"
-  },
-  "files": [
-    "bin",
-    "README.md",
-    "LICENSE",
-    ".github/actions/attribution-artisan/action.yml",
-    "templates/licenses"
-  ],
-  "keywords": [
-    "license",
-    "notice",
-    "compliance",
-    "oss",
-    "third-party",
-    "github-actions"
-  ],
-  "engines": {
-    "node": ">=18"
-  },
-  "repository": {
-    "type": "git",
-    "url": "git+https://github.com/hunt3r157/attribution-artisan.git"
-  },
-  "bugs": {
-    "url": "https://github.com/hunt3r157/attribution-artisan/issues"
-  },
-  "homepage": "https://github.com/hunt3r157/attribution-artisan#readme",
-  "scripts": {
-    "artisan:generate": "node bin/attribution-artisan.mjs generate"
-  }
+	"name": "attribution-artisan",
+	"version": "0.1.2",
+	"description": "Generate THIRD_PARTY_NOTICES.md and JSON from installed dependencies. Zero-dep CLI + GitHub Action.",
+	"license": "MIT",
+	"type": "module",
+	"bin": {
+		"attribution-artisan": "bin/attribution-artisan.mjs"
+	},
+	"files": [
+		"bin",
+		"README.md",
+		"LICENSE",
+		".github/actions/attribution-artisan/action.yml",
+		"templates/licenses"
+	],
+	"keywords": [
+		"license",
+		"notice",
+		"compliance",
+		"oss",
+		"third-party",
+		"github-actions"
+	],
+	"engines": {
+		"node": ">=18"
+	},
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/hunt3r157/attribution-artisan.git"
+	},
+	"bugs": {
+		"url": "https://github.com/hunt3r157/attribution-artisan/issues"
+	},
+	"homepage": "https://github.com/hunt3r157/attribution-artisan#readme",
+	"scripts": {
+		"artisan:generate": "node bin/attribution-artisan.mjs generate",
+		"test": "vitest run",
+		"lint": "biome check .",
+		"format": "biome check --write ."
+	},
+	"devDependencies": {
+		"@biomejs/biome": "^2.3.13",
+		"vitest": "^4.0.18"
+	}
 }
